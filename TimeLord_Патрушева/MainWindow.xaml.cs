@@ -24,5 +24,17 @@ namespace TimeLord_Патрушева
         {
             InitializeComponent();
         }
+
+        public enum pages
+        {
+            stopwatch //секундомер
+        }
+
+        public void OpenPages(pages page)
+        {
+            if (page == pages.stopwatch)
+                Frame.Navigate(new Pages.Stopwatch());
+        }
     }
+
 }
