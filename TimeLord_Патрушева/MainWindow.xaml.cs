@@ -24,18 +24,33 @@ namespace TimeLord_Патрушева
         public MainWindow()
         {
             InitializeComponent();
-            OpenPages(pages.stopwatch);
         }
 
         public enum pages
         {
-            stopwatch //секундомер
+            stopwatch,//секундомер
+            timer // таймер
         }
+
+        
 
         public void OpenPages(pages page)
         {
             if (page == pages.stopwatch)
                 Frame.Navigate(new Pages.Stopwatch());
+            if (page == pages.timer)
+                Frame.Navigate(new Pages.Timer());
+        }
+
+        private void Stopwatch_Click(object sender, RoutedEventArgs e)
+        {
+
+            OpenPages(pages.stopwatch);
+        }
+
+        private void Timer_Click(object sender, RoutedEventArgs e)
+        {
+            OpenPages(pages.timer);
         }
     }
 
