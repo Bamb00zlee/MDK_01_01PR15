@@ -69,5 +69,11 @@ namespace TimeLord_Патрушева.Pages
                 start.Content = "Начать"; // меняем надпись на кнопке
             }
         }
+
+        private void Click_TimeSave(object sender, RoutedEventArgs e)
+        {
+            string save = time.Content.ToString();
+            ForSaveTime.Items.Add(save);
+        }
     }
 }

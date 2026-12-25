@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using TimeLord_Патрушева.Pages;
 
 namespace TimeLord_Патрушева
 {
@@ -23,6 +24,7 @@ namespace TimeLord_Патрушева
         public MainWindow()
         {
             InitializeComponent();
+            OpenPages(pages.stopwatch);
         }
 
         public enum pages

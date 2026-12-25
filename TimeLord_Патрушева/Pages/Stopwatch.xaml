@@ -16,6 +16,9 @@
             Margin="299, 95, 299, 245"
             Foreground="White"
             FontSize="48"/>
+        <ListView
+            Name="ForSaveTime" 
+            Margin="280,165,272,118"/>
         <Button
             x:Name="start"
             Click="StartStopwatch"
@@ -35,6 +38,7 @@
             Width="100"
             Height="25"
             Background="White"
-            Foreground="#FFE8E100"/>
+            Foreground="#FFE8E100"
+            Click="Click_TimeSave"/>
     </Grid>
 </Page>
